@@ -1,0 +1,57 @@
+ecommerce-karate
+├── public
+│   ├── images
+│   │   ├── productos
+│   │   │   ├── uniformes
+│   │   │   │   ├── mochila_backpack.jpg
+│   │   │   │   ├── mochila_backpack2.jpg
+│   │   │   │   ├── mochila_backpack3.jpg
+│   │   │   │   ├── mochila_backpack4.jpg
+│   │   │   │   ├── playera_gakko_cobrakai.jpg
+│   │   │   │   ├── playera_gakko_cobrakai2.jpg
+│   │   │   │   ├── playera_gakko_cobrakai3.jpg
+│   │   │   │   ├── sudadera_greenteam_destructor.jpg
+│   │   │   │   ├── sudadera_greenteam_destructor2.jpg
+│   │   │   │   ├── sudadera_greenteam_destructor3.jpg
+│   │   │   │   ├── uniforme_greenteam_destructor.jpg
+│   │   │   │   ├── uniforme_greenteam_destructor2.jpg
+│   │   │   │   ├── uniforme_topten.jpg
+│   │   │   │   ├── uniforme_topten2.jpg
+│   │   │   │   └── uniforme_topten3.jpg
+│   │   │   └── protectores
+│   │   │       ├── bucal_semiprofesional.jpg
+│   │   │       ├── bucal_termoldeable.jpg
+│   │   │       ├── bucal_termoldeable2.jpg
+│   │   │       ├── casco_topten.jpg
+│   │   │       ├── casco_topten2.jpg
+│   │   │       ├── coderas_topten.jpg
+│   │   │       ├── coderas_topten2.jpg
+│   │   │       ├── coderas_topten3.jpg
+│   │   │       ├── concha_protectora_caballero.jpg
+│   │   │       ├── concha_protectora_caballero2.jpg
+│   │   │       ├── espinilleras_greenteam.jpg
+│   │   │       ├── espinilleras_greenteam2.jpg
+│   │   │       ├── guantes_topten.jpg
+│   │   │       ├── guantes_topten3.jpg
+│   │   │       ├── guantes_topten4.jpg
+│   │   │       ├── guantes_topten5.jpg
+│   │   │       ├── peto_dama_greenteam.jpg
+│   │   │       ├── peto_dama_greenteam2.jpg
+│   │   │       ├── septis.jpg
+│   │   │       ├── septis2.jpg
+│   │   │       └── septis3.jpg
+│   │   ├── banners
+│   │   │   ├── fondo.png
+│   │   │   ├── banner_transicion.jpg
+│   │   │   ├── banner_transicion2.jpg
+│   │   │   ├── banner_transicion3.jpg
+│   │   │   ├── banner_transicion4.jpg
+│   │   │   ├── banner_transicion5.jpg
+│   │   │   └── banner_transicion6.jpg
+│   │   └── logos
+│   │       ├── encabezado_derecho.png
+│   │       └── encabezado_izquierdo.png
+├── src
+├── package.json
+├── .env
+└── README.md
